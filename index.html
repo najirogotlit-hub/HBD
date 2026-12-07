@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff8f2">
+  <meta name="description" content="A little birthday wonderland made just for you.">
+  <title>Birthday Wonderland — A Day Made for You</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient--one"></div><div class="ambient ambient--two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Birthday Wonderland home"><span class="brand-mark">✳</span><span>little <b>birthday</b> club</span></a>
+    <nav class="desktop-nav" aria-label="เมนูหลัก">
+      <a href="#home" class="nav-link active" data-route="home">หน้าแรก</a>
+      <a href="#play" class="nav-link" data-route="play">กิจกรรม</a>
+      <a href="#memories" class="nav-link" data-route="memories">ความทรงจำ</a>
+      <a href="#message" class="nav-link" data-route="message">คำอวยพร</a>
+    </nav>
+    <button class="sound-toggle" id="soundToggle" aria-label="เปิดหรือปิดเสียง" title="เสียงประกอบ">♫ <span>เสียง</span></button>
+  </header>
+
+  <main>
+    <section class="view active" id="view-home" data-view="home">
+      <div class="hero-wrap">
+        <div class="hero-copy">
+          <div class="pill"><span class="pulse-dot"></span> TODAY IS YOUR SPECIAL DAY</div>
+          <p class="script-kicker">a little celebration for</p>
+          <h1>Happy<br><span>Birthday</span><i>!</i></h1>
+          <p class="hero-sub">วันนี้โลกใจดีกับเธอเป็นพิเศษนะ<br>ยินดีต้อนรับสู่พื้นที่เล็ก ๆ ที่ตั้งใจทำให้เธอยิ้ม ♡</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="startParty">เริ่มฉลองกันเลย <span>↗</span></button>
+            <button class="btn btn-quiet" id="openMainGift"><span class="gift-mini">✧</span> เปิดของขวัญ</button>
+          </div>
+          <div class="hero-foot"><span class="tiny-avatars"><i>☺</i><i>♡</i><i>✿</i></span><span>made with lots of love</span><span class="tiny-star">✦</span></div>
+        </div>
+        <div class="hero-art" aria-label="ภาพประกอบเค้กวันเกิดและลูกโป่ง">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <span class="float-star star-a">✦</span><span class="float-star star-b">✧</span><span class="float-star star-c">✳</span>
+          <div class="balloon balloon-pink"><i></i></div><div class="balloon balloon-yellow"><i></i></div><div class="balloon balloon-lilac"><i></i></div>
+          <div class="cake-scene">
+            <div class="cake-candle"><span></span></div>
+            <div class="cake-top"><span class="berry">♥</span><span class="berry">♥</span><span class="berry">♥</span></div>
+            <div class="cake-layer layer-top"><span class="icing-drip"></span></div>
+            <div class="cake-layer layer-bottom"><span class="icing-drip"></span></div>
+            <div class="cake-plate"></div>
+          </div>
+          <div class="art-note note-top">make a wish ✧</div><div class="art-note note-bottom">you are loved ♡</div>
+        </div>
+      </div>
+
+      <div class="home-strip">
+        <div class="strip-item"><span class="strip-icon peach">♡</span><div><b>วันนี้เป็นวันของเธอ</b><small>ขอให้มีแต่เรื่องใจฟู</small></div></div>
+        <div class="strip-item"><span class="strip-icon lilac">✦</span><div><b>มีอะไรให้เล่นเยอะเลย</b><small>ค่อย ๆ สำรวจได้ตามใจ</small></div></div>
+        <div class="strip-item"><span class="strip-icon mint">✿</span><div><b>เก็บโมเมนต์ดี ๆ ไว้</b><small>ความทรงจำของเรา</small></div></div>
+      </div>
+
+      <section class="section-block">
+        <div class="section-heading"><div><span class="eyebrow">A LITTLE BIRTHDAY ADVENTURE</span><h2>วันนี้มีอะไรบ้างนะ?</h2></div><a class="text-link" href="#play">ไปดูกิจกรรม <span>→</span></a></div>
+        <div class="feature-grid">
+          <button class="feature-card feature-peach" data-go="play"><span class="feature-emoji">🎡</span><span class="feature-label">PLAY & HAVE FUN</span><b>โซนกิจกรรม</b><small>วงล้อสุ่มภารกิจ · ควิซ · การ์ดขูด</small><span class="feature-arrow">↗</span></button>
+          <button class="feature-card feature-lilac" data-go="memories"><span class="feature-emoji">📸</span><span class="feature-label">LITTLE MOMENTS</span><b>กำแพงความทรงจำ</b><small>เพิ่มรูปและเรื่องราวที่อยากเก็บไว้</small><span class="feature-arrow">↗</span></button>
+          <button class="feature-card feature-mint" data-go="message"><span class="feature-emoji">💌</span><span class="feature-label">A NOTE FOR YOU</span><b>จดหมายถึงเธอ</b><small>คำอวยพรที่อยากให้ได้อ่าน</small><span class="feature-arrow">↗</span></button>
+        </div>
+      </section>
+    </section>
+
+    <section class="view" id="view-play" data-view="play">
+      <div class="page-heading"><span class="eyebrow">LET THE FUN BEGIN</span><h1>Birthday <span>Playground</span></h1><p>พักจากการเป็นผู้ใหญ่สักแป๊บ แล้วมาเล่นอะไรสนุก ๆ กัน!</p></div>
+      <div class="activity-grid">
+        <article class="activity-card wheel-card">
+          <div class="activity-top"><span class="activity-icon">🎡</span><span class="activity-tag">GAME 01</span></div>
+          <h2>วงล้อสุ่มความสุข</h2><p>หมุนดูว่าวันนี้จะได้ภารกิจน่ารักอะไร</p>
+          <div class="wheel-wrap"><div class="wheel-pointer">▼</div><canvas id="wheelCanvas" width="340" height="340" aria-label="วงล้อสุ่มกิจกรรม"></canvas><div class="wheel-center">SPIN<br>♡</div></div>
+          <p class="result-line" id="wheelResult" aria-live="polite">พร้อมแล้วก็กดหมุนเลย!</p>
+          <button class="btn btn-primary btn-full" id="spinWheel">หมุนวงล้อ <span>↻</span></button>
+        </article>
+        <article class="activity-card scratch-card">
+          <div class="activity-top"><span class="activity-icon">🎟️</span><span class="activity-tag">GAME 02</span></div>
+          <h2>Scratch & Reveal</h2><p>ขูดการ์ดเพื่อค้นหาข้อความลับของวันนี้</p>
+          <div class="scratch-area"><div class="scratch-message" id="scratchMessage">วันนี้เธอสมควรได้รับ<br><b>ความสุขแบบเต็มสิบ!</b> ♡</div><canvas id="scratchCanvas" width="600" height="300" aria-label="การ์ดขูดเปิดข้อความ"></canvas></div>
+          <div class="scratch-bottom"><span id="scratchStatus">ใช้นิ้วหรือเมาส์ถูบนการ์ด</span><button class="text-button" id="newScratch">สุ่มใบใหม่ ↻</button></div>
+        </article>
+        <article class="activity-card quiz-card">
+          <div class="activity-top"><span class="activity-icon">🧁</span><span class="activity-tag">GAME 03</span></div>
+          <h2>Birthday Mini Quiz</h2><p>ตอบคำถามเบา ๆ เกี่ยวกับวันพิเศษของเธอ</p>
+          <div class="quiz-progress"><span id="quizProgress">QUESTION 1 / 4</span><div><i id="quizProgressBar"></i></div></div>
+          <h3 id="quizQuestion">ถ้าเลือกเค้กได้หนึ่งรส วันนี้จะเลือกอะไร?</h3>
+          <div class="quiz-options" id="quizOptions"></div>
+          <p class="quiz-feedback" id="quizFeedback" aria-live="polite"></p>
+          <button class="btn btn-primary btn-full" id="quizNext" disabled>ข้อต่อไป <span>→</span></button>
+        </article>
+        <article class="activity-card wish-card">
+          <div class="activity-top"><span class="activity-icon">🫙</span><span class="activity-tag">GAME 04</span></div>
+          <h2>Wish Jar</h2><p>หยิบคำอวยพรหนึ่งใบจากโหลความสุข</p>
+          <div class="jar-stage"><div class="jar-lid"></div><div class="jar"><div class="jar-shine"></div><div class="jar-notes"><i>✦</i><i>♡</i><i>✿</i><i>★</i><i>✧</i></div><span>WISHES</span></div></div>
+          <div class="wish-output" id="wishOutput">ยังมีคำอวยพรอีกมากมายรอเธออยู่</div>
+          <button class="btn btn-primary btn-full" id="drawWish">หยิบคำอวยพร <span>♡</span></button>
+        </article>
+      </div>
+    </section>
+
+    <section class="view" id="view-memories" data-view="memories">
+      <div class="page-heading"><span class="eyebrow">THE GOOD OLD DAYS</span><h1>Memory <span>Garden</span></h1><p>พื้นที่เล็ก ๆ สำหรับรูปถ่ายและเรื่องราวที่อยากเก็บเอาไว้</p></div>
+      <div class="memory-toolbar"><div><b id="memoryCount">0 little moments</b><small>รูปที่เพิ่มจะถูกเก็บไว้ในเบราว์เซอร์ของอุปกรณ์นี้</small></div><label class="btn btn-primary upload-btn">＋ เพิ่มรูปภาพ<input id="memoryUpload" type="file" accept="image/*" multiple hidden></label></div>
+      <div class="memory-grid" id="memoryGrid">
+        <div class="memory-empty"><span>📷</span><b>สวนความทรงจำยังว่างอยู่</b><p>เพิ่มรูปที่ชอบ แล้วเริ่มเติมเรื่องราวลงไปกัน</p></div>
+      </div>
+      <p class="privacy-note">♡ รูปภาพจะไม่ถูกอัปโหลดไปที่เซิร์ฟเวอร์ แต่บันทึกไว้ในเบราว์เซอร์เครื่องนี้เท่านั้น</p>
+    </section>
+
+    <section class="view" id="view-message" data-view="message">
+      <div class="letter-layout">
+        <div class="letter-intro"><span class="eyebrow">A LITTLE LETTER, JUST FOR YOU</span><h1>To the <span>Birthday Star</span></h1><p>บางความรู้สึกอาจพูดออกมาไม่เก่ง เลยขอเขียนเก็บไว้ตรงนี้แทน</p><div class="letter-stamp">SEALED WITH<br><b>LOVE</b> ♡</div></div>
+        <article class="letter-paper">
+          <div class="paper-top"><span>✳ A NOTE FOR YOU</span><span>07 · 12 · 2026</span></div>
+          <div class="paper-decoration">♡</div>
+          <p class="letter-to">ถึงคนพิเศษ,</p>
+          <div class="letter-body">
+            <p>สุขสันต์วันเกิดนะ! ขอให้ปีนี้เป็นปีที่ใจดีกับเธอมาก ๆ ได้พบเจอเรื่องราวใหม่ ๆ ที่น่าตื่นเต้น ได้ทำสิ่งที่ชอบ และได้อยู่ท่ามกลางผู้คนที่เห็นคุณค่าของเธอ</p>
+            <p>ขอให้ความฝันที่ค่อย ๆ วางไว้เติบโตขึ้นทีละนิด มีวันที่หัวเราะจนเหนื่อย มีอาหารอร่อย ๆ มีเพลงเพราะ ๆ และมีช่วงเวลาที่ทำให้รู้สึกว่า “วันนี้เป็นวันที่ดีจัง”</p>
+            <p>ไม่จำเป็นต้องเก่งไปทุกเรื่อง ไม่ต้องรีบเติบโตตามใคร แค่ได้เป็นตัวเองในแบบที่สบายใจก็เก่งมากแล้ว</p>
+            <p>ขอบคุณที่เกิดมา และขอให้มีความสุขในแบบที่เธอสมควรได้รับเสมอ ♡</p>
+          </div>
+          <p class="letter-sign">with all the love,<br><b>someone who cares</b> ✦</p>
+          <div class="paper-bottom">MADE ESPECIALLY FOR YOU · KEEP THIS LITTLE NOTE</div>
+        </article>
+      </div>
+      <div class="message-actions"><button class="btn btn-primary" id="copyWish">คัดลอกคำอวยพร <span>⧉</span></button><button class="btn btn-soft" id="partyAgain">ฉลองอีกครั้ง! ✨</button></div>
+    </section>
+  </main>
+
+  <footer class="footer"><span>little birthday club <b>✳</b></span><span>made to make you smile · 2026</span></footer>
+
+  <nav class="mobile-nav" aria-label="เมนูหลัก">
+    <a href="#home" class="mobile-link active" data-route="home"><span>⌂</span>หน้าแรก</a>
+    <a href="#play" class="mobile-link" data-route="play"><span>✿</span>กิจกรรม</a>
+    <a href="#memories" class="mobile-link" data-route="memories"><span>▧</span>ความทรงจำ</a>
+    <a href="#message" class="mobile-link" data-route="message"><span>♡</span>คำอวยพร</a>
+  </nav>
+
+  <div class="modal-backdrop" id="giftModal" hidden>
+    <div class="gift-modal" role="dialog" aria-modal="true" aria-labelledby="giftTitle">
+      <button class="modal-close" id="closeGift" aria-label="ปิด">×</button>
+      <div class="modal-gift" id="modalGift">🎁</div>
+      <span class="eyebrow">A SURPRISE FOR YOU</span>
+      <h2 id="giftTitle">Make a little wish!</h2>
+      <p id="giftCopy">หลับตา อธิษฐาน แล้วกดเปิดของขวัญได้เลย</p>
+      <button class="btn btn-primary btn-full" id="revealGift">เปิดของขวัญ ♡</button>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
